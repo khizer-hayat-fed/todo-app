@@ -350,7 +350,8 @@ h1 {
 }
 
 /* Completed sample tasks are visibly crossed out. */
-.task-item.is-complete .task-title {
+.task-item.is-complete .task-title,
+.task-name input:checked ~ .task-title {
     color: #9aa1af;
     text-decoration: line-through;
     text-decoration-thickness: 1px;
