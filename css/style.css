@@ -1,0 +1,419 @@
+/* Theme colors and typography used throughout the page. */
+:root {
+    color-scheme: light;
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #20283a;
+    background: #f3f6fc;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-width: 320px;
+    min-height: 100vh;
+    margin: 0;
+    padding: 52px 24px 32px;
+    background:
+        radial-gradient(circle at 12% 8%, rgba(194, 210, 255, 0.44), transparent 27rem),
+        #f3f6fc;
+}
+
+button,
+input,
+select {
+    font: inherit;
+}
+
+/* Main page width and heading layout. */
+.app-shell {
+    width: min(100%, 1080px);
+    margin: 0 auto;
+}
+
+.page-header {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    margin-bottom: 28px;
+}
+
+.brand-mark {
+    display: grid;
+    width: 54px;
+    height: 54px;
+    flex: 0 0 auto;
+    place-items: center;
+    border-radius: 17px;
+    background: #596bc1;
+    color: #fff;
+    font-size: 1.55rem;
+    font-weight: 700;
+    box-shadow: 0 8px 18px rgba(89, 107, 193, 0.24);
+}
+
+.page-heading {
+    min-width: 0;
+}
+
+.eyebrow,
+.section-kicker {
+    margin: 0 0 5px;
+    color: #6979c5;
+    font-size: 0.68rem;
+    font-weight: 750;
+    letter-spacing: 0.14em;
+}
+
+h1,
+h2,
+p {
+    margin-top: 0;
+}
+
+h1 {
+    margin-bottom: 5px;
+    font-size: clamp(1.8rem, 4vw, 2.35rem);
+    letter-spacing: -0.055em;
+}
+
+.page-subtitle {
+    margin-bottom: 0;
+    color: #7e879a;
+    font-size: 0.94rem;
+}
+
+.date-label {
+    margin: 0 0 0 auto;
+    padding: 10px 14px;
+    border: 1px solid #e4e8f1;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.8);
+    color: #697286;
+    font-size: 0.82rem;
+    white-space: nowrap;
+}
+
+.date-label span {
+    margin-right: 5px;
+    color: #6879c6;
+}
+
+/* Shared white panels make form and task sections feel consistent. */
+.panel,
+.tasks-section {
+    border: 1px solid #e6eaf2;
+    border-radius: 18px;
+    background: #fff;
+    box-shadow: 0 14px 38px rgba(40, 53, 91, 0.06);
+}
+
+.form-panel {
+    margin-bottom: 30px;
+    padding: 24px;
+}
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 19px;
+}
+
+.section-heading h2,
+.tasks-toolbar h2 {
+    margin-bottom: 0;
+    font-size: 1.12rem;
+    letter-spacing: -0.025em;
+}
+
+.plus-mark {
+    display: grid;
+    width: 34px;
+    height: 34px;
+    place-items: center;
+    border-radius: 10px;
+    background: #eef0fb;
+    color: #596bc1;
+    font-size: 1.35rem;
+}
+
+/* Desktop form uses a single row; responsive breakpoints are added below. */
+.task-form {
+    display: grid;
+    grid-template-columns: minmax(220px, 1.7fr) minmax(150px, 1fr) minmax(160px, 1fr) auto;
+    align-items: end;
+    gap: 13px;
+}
+
+.form-field {
+    display: grid;
+    gap: 7px;
+    min-width: 0;
+}
+
+.form-field label {
+    color: #555f74;
+    font-size: 0.78rem;
+    font-weight: 650;
+}
+
+.form-field input,
+.form-field select {
+    width: 100%;
+    min-width: 0;
+    height: 45px;
+    padding: 0 12px;
+    border: 1px solid #dfe4ee;
+    border-radius: 10px;
+    outline: none;
+    background: #fff;
+    color: #30394d;
+    font-size: 0.86rem;
+}
+
+.form-field input::placeholder {
+    color: #a0a7b5;
+}
+
+.form-field input:focus,
+.form-field select:focus {
+    border-color: #7585d0;
+    box-shadow: 0 0 0 3px rgba(104, 121, 203, 0.13);
+}
+
+.add-task-button {
+    height: 45px;
+    padding: 0 17px;
+    border: 0;
+    border-radius: 10px;
+    background: #596bc1;
+    color: #fff;
+    font-size: 0.84rem;
+    font-weight: 650;
+    white-space: nowrap;
+}
+
+.add-task-button span {
+    margin-right: 4px;
+    font-size: 1.05rem;
+}
+
+/* Toolbar and filter buttons sit above the sample task list. */
+.tasks-section {
+    padding: 24px;
+}
+
+.tasks-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    margin-bottom: 20px;
+}
+
+.tasks-toolbar h2 {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 1.2rem;
+}
+
+.task-total {
+    display: inline-grid;
+    min-width: 25px;
+    height: 23px;
+    place-items: center;
+    border-radius: 7px;
+    background: #eef0fb;
+    color: #596bc1;
+    font-size: 0.7rem;
+    letter-spacing: 0;
+}
+
+.task-filters {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 4px;
+    border: 1px solid #e9ecf3;
+    border-radius: 11px;
+    background: #f8f9fc;
+}
+
+.filter-button {
+    min-height: 33px;
+    padding: 0 12px;
+    border: 0;
+    border-radius: 8px;
+    background: transparent;
+    color: #788195;
+    font-size: 0.78rem;
+}
+
+.filter-button.is-selected {
+    background: #fff;
+    color: #4c5eaf;
+    font-weight: 700;
+    box-shadow: 0 1px 4px rgba(37, 49, 85, 0.12);
+}
+
+.filter-button span {
+    margin-left: 3px;
+}
+
+/* Grid columns align task information and actions on wider screens. */
+.task-list-header,
+.task-item {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 120px 155px 142px;
+    align-items: center;
+    gap: 16px;
+}
+
+.task-list-header {
+    padding: 0 15px 10px;
+    color: #8b93a4;
+    font-size: 0.7rem;
+    font-weight: 650;
+}
+
+.task-list {
+    display: grid;
+    gap: 9px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.task-item {
+    min-height: 66px;
+    padding: 11px 15px;
+    border: 1px solid #edf0f5;
+    border-radius: 12px;
+    background: #fcfdff;
+}
+
+.task-name {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    min-width: 0;
+    cursor: pointer;
+}
+
+.task-name input {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+}
+
+.checkbox-visual {
+    display: grid;
+    width: 19px;
+    height: 19px;
+    flex: 0 0 auto;
+    place-items: center;
+    border: 1.5px solid #cbd2df;
+    border-radius: 6px;
+    background: #fff;
+}
+
+.task-name input:checked + .checkbox-visual {
+    border-color: #596bc1;
+    background: #596bc1;
+}
+
+.task-name input:checked + .checkbox-visual::after {
+    content: "✓";
+    color: #fff;
+    font-size: 0.76rem;
+    font-weight: 700;
+}
+
+.task-name input:focus-visible + .checkbox-visual {
+    outline: 3px solid rgba(104, 121, 203, 0.25);
+    outline-offset: 2px;
+}
+
+.task-title {
+    overflow-wrap: anywhere;
+    color: #30394d;
+    font-size: 0.88rem;
+    font-weight: 550;
+}
+
+/* Completed sample tasks are visibly crossed out. */
+.task-item.is-complete .task-title {
+    color: #9aa1af;
+    text-decoration: line-through;
+    text-decoration-thickness: 1px;
+}
+
+.task-priority,
+.task-due-date {
+    color: #697286;
+    font-size: 0.8rem;
+}
+
+.priority-badge {
+    display: inline-block;
+    padding: 5px 9px;
+    border-radius: 7px;
+    font-size: 0.72rem;
+    font-weight: 700;
+}
+
+/* Each priority level has its own color for quick scanning. */
+.priority-low {
+    background: #e8f6ef;
+    color: #39845e;
+}
+
+.priority-medium {
+    background: #fff3dc;
+    color: #a36a17;
+}
+
+.priority-high {
+    background: #fde9e8;
+    color: #b94f4c;
+}
+
+.task-actions {
+    display: flex;
+    gap: 7px;
+}
+
+.action-button {
+    min-height: 31px;
+    padding: 0 9px;
+    border: 1px solid #e5e8ef;
+    border-radius: 8px;
+    background: #fff;
+    font-size: 0.73rem;
+    font-weight: 600;
+}
+
+.edit-button {
+    color: #5b6cb8;
+}
+
+.delete-button {
+    color: #bd5b5b;
+}
+
+.page-footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 19px;
+    color: #939bac;
+    font-size: 0.73rem;
+}
