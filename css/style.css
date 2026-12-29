@@ -417,3 +417,141 @@ h1 {
     color: #939bac;
     font-size: 0.73rem;
 }
+
+/* Tablet layout reflows task details into compact two-row cards. */
+@media (max-width: 900px) {
+    body {
+        padding: 38px 24px 28px;
+    }
+
+    .task-list-header {
+        display: none;
+    }
+
+    .task-item {
+        grid-template-columns: minmax(0, 1fr) auto;
+        grid-template-areas:
+            "name actions"
+            "priority due";
+        row-gap: 9px;
+    }
+
+    .task-name {
+        grid-area: name;
+    }
+
+    .task-priority {
+        grid-area: priority;
+    }
+
+    .task-due-date {
+        grid-area: due;
+        justify-self: end;
+    }
+
+    .task-actions {
+        grid-area: actions;
+        justify-self: end;
+    }
+
+    .task-priority,
+    .task-due-date {
+        display: flex;
+        align-items: center;
+        gap: 7px;
+    }
+
+    .task-priority::before,
+    .task-due-date::before {
+        content: attr(data-label);
+        color: #8b93a4;
+        font-size: 0.68rem;
+    }
+}
+
+/* Small screens stack every form control and give filters full-width buttons. */
+@media (max-width: 600px) {
+    body {
+        padding: 26px 14px 22px;
+    }
+
+    .page-header {
+        gap: 12px;
+        margin-bottom: 22px;
+    }
+
+    .brand-mark {
+        width: 46px;
+        height: 46px;
+        border-radius: 14px;
+    }
+
+    .date-label {
+        display: none;
+    }
+
+    .page-subtitle {
+        font-size: 0.84rem;
+    }
+
+    .form-panel,
+    .tasks-section {
+        padding: 18px;
+        border-radius: 15px;
+    }
+
+    .form-panel {
+        margin-bottom: 21px;
+    }
+
+    .task-form {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 12px;
+    }
+
+    .task-title-field {
+        grid-column: auto;
+    }
+
+    .add-task-button {
+        width: 100%;
+    }
+
+    .tasks-toolbar {
+        align-items: stretch;
+        flex-direction: column;
+        gap: 14px;
+    }
+
+    .task-filters {
+        width: 100%;
+    }
+
+    .filter-button {
+        flex: 1;
+        padding: 0 7px;
+    }
+
+    .task-item {
+        padding: 12px;
+    }
+
+    .task-title {
+        font-size: 0.82rem;
+    }
+
+    .task-actions {
+        gap: 5px;
+    }
+
+    .action-button {
+        padding: 0 7px;
+        font-size: 0.69rem;
+    }
+
+    .page-footer {
+        flex-direction: column;
+        gap: 4px;
+        padding: 0 3px;
+    }
+}
