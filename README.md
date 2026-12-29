@@ -1,6 +1,6 @@
 # Todo App
 
-A small, responsive todo list built with semantic HTML, CSS, and vanilla JavaScript. Tasks can be added and deleted, and are saved in the browser's `localStorage`.
+This is a course exercise: a small, responsive todo list built with semantic HTML, CSS, and vanilla JavaScript. Tasks can be added and deleted, and are saved in the browser's `localStorage`.
 
 ## Run the app
 
