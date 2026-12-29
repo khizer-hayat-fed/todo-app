@@ -1,30 +1,26 @@
-# Todo App
+# My Daily Tasks
 
-This is a course exercise: a small, responsive todo list built with semantic HTML, CSS, and vanilla JavaScript. Tasks can be added and deleted, and are saved in the browser's `localStorage`.
+A static, responsive Todo Application webpage created for a course exercise using semantic HTML and CSS. It demonstrates the layout of a task form, filters, priorities, and sample tasks. Form controls and action buttons are visual only; functionality is not part of this version.
 
-## Run the app
+## Run the page
 
-Open `index.html` in a modern web browser. The app does not need a server, database, or package installation.
+Open `index.html` in a modern web browser. No server or package installation is required.
 
-## Project files
-
-| File | Purpose |
-| --- | --- |
-| `index.html` | Semantic page structure, task form, list, and footer |
-| `style.css` | Layout, colors, and responsive mobile/tablet/desktop styles |
-| `script.js` | Add/delete behavior, rendering, and browser storage |
-
-## Notes
-
-- Tasks are stored only in the current browser on the current device. They are not synced to an account or server.
-- The app uses `textContent` when showing task names, so user-entered text is treated as text rather than HTML.
-
-## Git basics
+## Project structure
 
 ```text
-git init
-git add .
-git commit -m "Build responsive todo app"
-git remote add origin https://github.com/khizer-hayat-fed/todo-app.git
-git push -u origin main
+todo-app/
+├── index.html
+├── css/
+│   └── style.css
+├── README.md
+└── screenshots/
 ```
+
+## Git history
+
+The page structure, styling, and responsive layout are tracked as separate commits.
+
+## GitHub
+
+Public repository: https://github.com/khizer-hayat-fed/todo-app
