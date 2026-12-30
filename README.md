@@ -22,4 +22,4 @@ The page structure, styling, and responsive layout are tracked as separate commi
 
 ## GitHub
 
-Public repository: https://github.com/khizer-hayat-fed/todo-app
+Public repository: https://github.com/khizer-hayat-fed/todo-application
