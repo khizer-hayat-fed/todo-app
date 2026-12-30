@@ -14,7 +14,6 @@ todo-app/
 ├── css/
 │   └── style.css
 ├── README.md
-└── screenshots/
 ```
 
 ## Git history
